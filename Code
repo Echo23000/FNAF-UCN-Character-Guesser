@@ -1,0 +1,78 @@
+import random
+
+#All Characters
+q1 = ['Freddy', 'Bonnie', 'Chica', 'Foxy', 'Toy Freddy', 'Toy Bonnie', 'Toy Chica', 'Mangle', 'BB', 'JJ']
+q2 = ['Withered Chica', 'Withered Bonnie', 'Marionette', 'Golden Freddy', 'Springtrap', 'Phantom Mangle', 'Phantom Freddy', 'Phantom BB', 'Nightmare Freddy', 'Nightmare Bonnie']
+q3 = ['Nightmare Fredbear', 'Nightmare', 'Jack-o-Chica', 'Nightmare Mangle', 'Nightmarionne', 'Nightmare BB', 'Old Man Consequences', 'Circus Baby', 'Ballora', 'Funtime Foxy']
+q4 = ['Ennard', 'Trash and Gang', 'Helpy', 'Happy Frog', 'Mr Hippo', 'Pigpatch', 'Nedd Bear', 'Orville Elephant', 'Rockstar Freddy', 'Rockstar Bonnie']
+q5 = ['Rockstar Chica', 'Rockstar Foxy', 'Music Man', 'El Chip', 'Funtime Chica', 'Molten Freddy', 'Scrap Baby', 'Afton', 'Lefty', 'Phone Guy']
+
+UCN = [q1, q2, q3, q4, q5]
+
+#Character picker and storer
+a1 = round(int(random.randint(0, 4)))
+a2 = round(int(random.randint(0, 9)))
+
+A = UCN[a1][a2]
+
+#Hints
+hint_database = {
+    
+    #Chapters
+    'Chapter 1': ['Freddy', 'Bonnie', 'Chica', 'Foxy'],
+    'Chapter 2': ['Toy Freddy', 'Toy Bonnie', 'Toy Chica', 'Mangle', 'BB', 'JJ', 'Withered Chica', 'Withered Bonnie', 'Marionette', 'Golden Freddy'],
+    'Chapter 3': ['Springtrap', 'Phantom Mangle', 'Phantom Freddy', 'Phantom BB'],
+    'Chapter 4': ['Nightmare Freddy', 'Nightmare Bonnie', 'Jack-o-Chica', 'Nightmare Mangle', 'Nightmarionne', 'Nightmare BB', 'Nightmare Fredbear', 'Nightmare'],
+    'Sister Location': ['Circus Baby', 'Ballora', 'Funtime Foxy', 'Ennard'],
+    'Pizzaria Simulator': ['Trash and Gang', 'Helpy', 'Happy Frog', 'Mr Hippo', 'Pigpatch', 'Nedd Bear', 'Orville Elephant', 'Rockstar Freddy', 'Rockstar Bonnie', 'Rockstar Chica', 'Rockstar Foxy', 'Music Man', 'El Chip', 'Funtime Chica', 'Molten Freddy', 'Scrap Baby', 'Afton', 'Lefty'],
+    
+    #Color
+    'Brown': ['Freddy', 'Toy Freddy', 'Nightmare Freddy', 'Nedd Bear', 'Rockstar Freddy', 'El Chip'],
+    'Blue': ['Bonnie', 'Toy Bonnie', 'Withered Bonnie', 'Nightmare Bonnie', 'Rockstar Bonnie', 'Phone Guy'],
+    'Yellow': ['Chica', 'Toy Chica', 'Withered Chica', 'Golden Freddy', 'Nightmare Fredbear', 'Rockstar Chica'],
+    'Red': ['Foxy', 'Rockstar Foxy', 'Old Man Consequences'],
+    'White': ['Circus Baby', 'Ballora', 'Funtime Foxy', 'Music Man', 'Funtime Chica'],
+    'Green': ['Springtrap', 'Phantom Mangle', 'Phantom Freddy', 'Phantom BB', 'Happy Frog'],
+    'Black': ['Marionette', 'Nightmare', 'Nightmarionne', 'Lefty'],
+    'Gray': ['Mangle', 'Nightmare Mangle', 'Ennard', 'Molten Freddy', 'Scrap Baby'],
+    'Purple': ['Mr Hippo'],
+    'Pink': ['Pigpatch'],
+    'Orange': ['Jack-o-Chica', 'Orville Elephant'],
+    'Multicolored': ['BB', 'JJ', 'Nightmare BB', 'Trash and Gang', 'Afton'],
+    
+    #Side
+    'Left Door': ['Freddy', 'Nightmare Fredbear'],
+    'Right Door': ['Nightmare Bonnie', 'Nightmare', 'Nightmare Mangle', 'Circus Baby'],
+    'Both Doors': ['Jack-o-Chica', 'Ballora', 'Rockstar Chica'],
+    'Front Vent Right': ['Withered Chica'],
+    'Front Vent Middle': ['Ennard', 'Molten Freddy'],
+    'Front Vent Random': ['Srpingtrap', 'Mangle'],
+    'Side Vent': ['BB', 'JJ', 'Afton'],
+    'In-Office': ['Golden Freddy', 'Phantom Mangle', 'Phantom BB', 'Phantom Freddy', 'Nightmarionne', 'Nightmare BB', 'Old Man Consequences', 'Helpy', 'Rockstar Freddy', 'Rockstar Bonnie', 'El Chip', 'Funtime Chica', 'Phone Guy'],
+    'Air Ducts': ['Happy Frog', 'Mr Hippo', 'Pigpatch', 'Nedd Bear', 'Orville Elephant'],
+    
+    #Other
+    'Distraction (Non-Lethal)': ['Bonnie', 'BB', 'JJ', 'Phantom Mangle', 'Phantom Freddy', 'Phantom BB', 'Old Man Consequences', 'Trash and Gang', 'Helpy', 'Rockstar Foxy', 'El Chip', 'Funtime Chica', 'Phone Guy'],
+    'Cams Distraction (Non-Lethal)': ['Trash and Gang', 'Phantom BB', 'Phantom Mangle'],
+    'Noise Disturbance': ['Phantom Mangle', 'Helpy', 'Phone Guy'],
+    'Attention Seeking': ['Chica', 'Foxy', 'Toy Freddy', 'Puppet', 'Nightmare Freddy', 'Jack-o-Chica', 'Nightmarionne', 'Nightmare BB', 'Funtime Foxy', 'Rockstar Bonnie', 'Music Man', 'Afton', 'Lefty'],
+    'New Look': ['Toy Freddy', 'Toy Bonnie', 'Toy Chica']
+}
+
+print('Hints:')
+
+for list_name, current_list in hint_database.items():
+    if A in current_list:
+
+        print(f"{list_name}")
+
+print()
+Input = input('What do you think?')
+
+if Input == A:
+    print()
+    print('Correct! 😄')
+else:
+    print('Incorrect :(')
+    print()
+    print('Answer: ', A)
